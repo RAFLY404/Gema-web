@@ -47,7 +47,7 @@ export const site = {
   about: {
     eyebrow: "A LITTLE ABOUT ME",
     heading: ["Marketing across", "perspectives."],
-    note: "A global lens, a thoughtful approach, and a curiosity about what makes people connect.",
+    note: "",
     paragraphs: [
       "I’m a third-year Global Business Marketing student at Binus University, focused on international business, marketing strategy, and consumer behavior.",
       "My coursework spans digital marketing, market research, brand management, business development, and marketing communications. I bring clear communication, critical thinking, problem-solving, and collaborative energy to each project.",
@@ -61,7 +61,7 @@ export const site = {
     id: "focus",
     eyebrow: "WHERE I’M CURIOUS",
     heading: ["Areas of", "focus."],
-    note: "The ideas and disciplines shaping how I see the world of business.",
+    note: "",
     items: [
       { title: "International Business", icon: "↗" },
       { title: "Marketing Strategy", icon: "◌" },
@@ -75,7 +75,7 @@ export const site = {
     id: "experience",
     eyebrow: "LEARNING BY DOING",
     heading: ["Experience &", "involvement."],
-    note: "A place to share the work, communities, and responsibilities that have shaped your journey.",
+    note: "",
     editNote: "",
     items: [
       {
@@ -116,7 +116,7 @@ export const site = {
     id: "skills",
     eyebrow: "WHAT I BRING",
     heading: ["A growing toolkit,", "well rounded."],
-    note: "A mix of marketing foundations, business understanding, and people skills.",
+    note: "",
     groups: [
       {
         name: "Marketing",
@@ -150,7 +150,7 @@ export const site = {
     id: "contact",
     eyebrow: "LET’S CONNECT",
     heading: ["The next good thing", "starts with hello."],
-    note: "Looking for an intern or an early-career marketer? I’d be glad to hear what you’re building.",
+    note: "",
     intro: "For internship opportunities, collaborations, or a conversation about marketing and business, reach out anytime.",
     socialLabels: { linkedin: "LinkedIn", email: "Email" },
     form: {
